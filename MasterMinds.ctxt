@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=MasterMinds
+comment1.params=topic\ questions\ answers
+comment1.target=int\ startQuiz(java.lang.String,\ java.lang.String[],\ int[])
+comment1.text=This\ method\ handles\ the\ questions\r\nfor\ the\ selected\ topic.\r\n
+comment2.params=
+comment2.target=void\ quizTopic()
+comment2.text=This\ method\ will\ handle\ the\ logic\ for\ \r\nchoosing\ this\ quiz.\r\n
+comment3.params=name
+comment3.target=void\ displayScore(java.lang.String)
+numComments=4
